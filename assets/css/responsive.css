@@ -1,0 +1,1536 @@
+/* ==========================================================
+                    RESPONSIVE ENSANA
+========================================================== */
+
+
+/* ==========================================================
+                    CONTAINER
+========================================================== */
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:92%;
+
+        max-width:1200px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    HEADER
+========================================================== */
+
+@media (max-width:992px){
+
+    .header .menu{
+
+        display:none;
+
+    }
+
+
+    .header .btn-header{
+
+        display:none;
+
+    }
+
+
+    .menu-mobile{
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+        width:44px;
+
+        height:44px;
+
+        border:0;
+
+        border-radius:14px;
+
+        background:#EDF8F0;
+
+        color:#46A66F;
+
+        font-size:19px;
+
+        cursor:pointer;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    HERO
+========================================================== */
+
+@media (max-width:1200px){
+
+    .hero{
+
+        padding-top:150px;
+
+        padding-bottom:80px;
+
+    }
+
+
+    .hero-grid{
+
+        gap:50px;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:3.6rem;
+
+    }
+
+
+    .hero-image img{
+
+        max-width:600px;
+
+    }
+
+
+    .floating-card{
+
+        width:280px;
+
+        right:0;
+
+        bottom:15px;
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .hero{
+
+        min-height:auto;
+
+        padding-top:140px;
+
+        padding-bottom:80px;
+
+    }
+
+
+    .hero-grid{
+
+        grid-template-columns:1fr;
+
+        gap:55px;
+
+        text-align:center;
+
+    }
+
+
+    .hero-content{
+
+        max-width:720px;
+
+        margin:0 auto;
+
+    }
+
+
+    .hero-content p{
+
+        margin-left:auto;
+
+        margin-right:auto;
+
+    }
+
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+
+    .hero-image{
+
+        order:2;
+
+    }
+
+
+    .hero-image img{
+
+        max-width:620px;
+
+    }
+
+
+    .floating-card{
+
+        position:relative;
+
+        right:auto;
+
+        bottom:auto;
+
+        width:100%;
+
+        max-width:360px;
+
+        margin:-45px auto 0;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .hero{
+
+        padding-top:120px;
+
+        padding-bottom:65px;
+
+    }
+
+
+    .hero-grid{
+
+        gap:40px;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:2.8rem;
+
+        line-height:1.15;
+
+    }
+
+
+    .hero-content p{
+
+        font-size:.98rem;
+
+        line-height:1.75;
+
+    }
+
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        width:100%;
+
+        gap:12px;
+
+    }
+
+
+    .hero-btn{
+
+        width:100%;
+
+        max-width:340px;
+
+    }
+
+
+    .hero-image img{
+
+        width:100%;
+
+        max-width:100%;
+
+        border-radius:28px;
+
+    }
+
+
+    .floating-card{
+
+        max-width:100%;
+
+        margin-top:-25px;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .hero{
+
+        padding-top:105px;
+
+        padding-bottom:55px;
+
+    }
+
+
+    .hero-content{
+
+        text-align:center;
+
+    }
+
+
+    .hero-badge{
+
+        font-size:.75rem;
+
+        padding:9px 15px;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:2.15rem;
+
+    }
+
+
+    .hero-content p{
+
+        font-size:.9rem;
+
+        margin-top:20px;
+
+        margin-bottom:28px;
+
+    }
+
+
+    .hero-btn{
+
+        min-height:54px;
+
+        font-size:.9rem;
+
+    }
+
+
+    .floating-card{
+
+        padding:17px;
+
+        border-radius:20px;
+
+    }
+
+}
+
+
+@media (max-width:420px){
+
+    .hero{
+
+        padding-top:95px;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:1.9rem;
+
+    }
+
+
+    .hero-content p{
+
+        font-size:.86rem;
+
+    }
+
+
+    .hero-btn{
+
+        min-height:51px;
+
+        font-size:.86rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    SOBRE
+========================================================== */
+
+@media (max-width:992px){
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+
+    }
+
+
+    .about-image{
+
+        max-width:650px;
+
+        margin:0 auto;
+
+    }
+
+
+    .about-content{
+
+        max-width:720px;
+
+        margin:0 auto;
+
+        text-align:center;
+
+    }
+
+
+    .about-list{
+
+        justify-content:center;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .about{
+
+        padding:85px 0;
+
+    }
+
+
+    .about-content h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .about-content p{
+
+        font-size:.9rem;
+
+        line-height:1.75;
+
+    }
+
+
+    .about-list{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .about{
+
+        padding:70px 0;
+
+    }
+
+
+    .about-content h2{
+
+        font-size:1.75rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TÍTULOS GERAIS
+========================================================== */
+
+@media (max-width:992px){
+
+    .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .section-title{
+
+        max-width:100%;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .section-title p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    ESPECIALIDADES
+========================================================== */
+
+@media (max-width:1200px){
+
+    .stats-container{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .especialidades{
+
+        padding:95px 0;
+
+    }
+
+
+    .especialidadesSwiper{
+
+        padding-left:5px;
+
+        padding-right:5px;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .stats-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .stat-card{
+
+        width:100%;
+
+    }
+
+
+    .especialidades .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .especialidadesSwiper{
+
+        padding-bottom:70px;
+
+    }
+
+
+    .especialidadesSwiper
+    .swiper-button-prev,
+
+    .especialidadesSwiper
+    .swiper-button-next{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+
+    .especialidadesSwiper
+    .swiper-button-prev{
+
+        left:0;
+
+    }
+
+
+    .especialidadesSwiper
+    .swiper-button-next{
+
+        right:0;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .especialidades{
+
+        padding:70px 0;
+
+    }
+
+
+    .stat-card{
+
+        padding:18px;
+
+        border-radius:20px;
+
+    }
+
+
+    .stat-icon{
+
+        width:52px;
+
+        height:52px;
+
+        min-width:52px;
+
+    }
+
+
+    .stat-content h3{
+
+        font-size:1.25rem;
+
+    }
+
+
+    .especialidade-card{
+
+        border-radius:26px;
+
+    }
+
+
+    .card-image{
+
+        height:220px;
+
+    }
+
+
+    .card-info{
+
+        padding:22px;
+
+    }
+
+
+    .card-info h3{
+
+        font-size:1.2rem;
+
+    }
+
+
+    .card-info p{
+
+        font-size:.88rem;
+
+    }
+
+
+    .btn-especialidades{
+
+        width:100%;
+
+        max-width:330px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    HISTÓRIAS
+========================================================== */
+
+@media (max-width:1200px){
+
+    .historias-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .historias{
+
+        padding:95px 0;
+
+    }
+
+
+    .historias-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .historias{
+
+        padding:85px 0;
+
+    }
+
+
+    .historias-grid{
+
+        grid-template-columns:1fr;
+
+        gap:22px;
+
+    }
+
+
+    .historias-title{
+
+        margin-bottom:45px;
+
+    }
+
+
+    .historias-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .historia-visual{
+
+        height:300px;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .historias{
+
+        padding:75px 0;
+
+    }
+
+
+    .historias-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .historia-visual{
+
+        height:275px;
+
+    }
+
+
+    .historia-content{
+
+        padding:23px;
+
+    }
+
+}
+
+
+@media (max-width:420px){
+
+    .historias{
+
+        padding:65px 0;
+
+    }
+
+
+    .historias-title h2{
+
+        font-size:1.65rem;
+
+    }
+
+
+    .historia-visual{
+
+        height:250px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    PROGRAMAS
+========================================================== */
+
+@media (max-width:1200px){
+
+    .programas-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .programas{
+
+        padding:95px 0;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .programas{
+
+        padding:85px 0;
+
+    }
+
+
+    .programas-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .programa-card{
+
+        min-height:auto;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .programas{
+
+        padding:75px 0;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .programa-card{
+
+        padding:25px;
+
+        border-radius:26px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    JORNADA
+========================================================== */
+
+@media (max-width:1200px){
+
+    .timeline{
+
+        gap:20px;
+
+    }
+
+
+    .timeline-item{
+
+        padding:0 8px;
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .jornada{
+
+        padding:95px 0;
+
+    }
+
+
+    .timeline{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:55px 30px;
+
+    }
+
+
+    .timeline::before{
+
+        display:none;
+
+    }
+
+
+    .timeline-item::after{
+
+        display:none;
+
+    }
+
+
+    .jornada .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .jornada{
+
+        padding:85px 0;
+
+    }
+
+
+    .timeline{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+
+    .timeline-item{
+
+        padding:0 25px;
+
+    }
+
+
+    .timeline-item p{
+
+        max-width:380px;
+
+    }
+
+
+    .jornada .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .jornada{
+
+        padding:75px 0;
+
+    }
+
+
+    .timeline-icon{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+
+    .timeline-item h3{
+
+        font-size:1.12rem;
+
+    }
+
+
+    .timeline-item p{
+
+        font-size:.83rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    DIFERENCIAIS
+========================================================== */
+
+@media (max-width:1200px){
+
+    .diferenciais-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .diferenciais{
+
+        padding:95px 0;
+
+    }
+
+
+    .diferenciais .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .diferenciais{
+
+        padding:85px 0;
+
+    }
+
+
+    .diferenciais-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .diferencial-card{
+
+        min-height:auto;
+
+    }
+
+
+    .diferenciais .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .diferenciais{
+
+        padding:75px 0;
+
+    }
+
+
+    .diferenciais .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .diferencial-card{
+
+        padding:25px;
+
+        border-radius:26px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CTA
+========================================================== */
+
+@media (max-width:992px){
+
+    .cta{
+
+        padding:95px 0;
+
+    }
+
+
+    .cta-content h2{
+
+        font-size:2.5rem;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .cta{
+
+        padding:80px 0;
+
+    }
+
+
+    .cta-content{
+
+        max-width:650px;
+
+    }
+
+
+    .cta-content h2{
+
+        font-size:2.15rem;
+
+    }
+
+
+    .cta-content p{
+
+        font-size:.9rem;
+
+    }
+
+
+    .cta .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+
+    .cta .hero-btn{
+
+        width:100%;
+
+        max-width:340px;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .cta{
+
+        padding:70px 0;
+
+    }
+
+
+    .cta-content h2{
+
+        font-size:1.9rem;
+
+    }
+
+
+    .cta-content p{
+
+        font-size:.87rem;
+
+    }
+
+}
+
+
+@media (max-width:420px){
+
+    .cta-content h2{
+
+        font-size:1.7rem;
+
+    }
+
+
+    .cta .hero-btn{
+
+        max-width:100%;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    FOOTER
+========================================================== */
+
+@media (max-width:1100px){
+
+    .footer-grid{
+
+        grid-template-columns:
+            1.4fr
+            1fr
+            1fr;
+
+    }
+
+
+    .footer-col:last-child{
+
+        grid-column:span 3;
+
+    }
+
+}
+
+
+@media (max-width:992px){
+
+    .footer{
+
+        padding:70px 0 25px;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:45px 35px;
+
+    }
+
+
+    .footer-col:last-child{
+
+        grid-column:auto;
+
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .footer{
+
+        padding:60px 0 22px;
+
+    }
+
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        gap:35px;
+
+    }
+
+
+    .footer-col{
+
+        text-align:center;
+
+    }
+
+
+    .footer-col p{
+
+        max-width:420px;
+
+        margin:20px auto 0;
+
+    }
+
+
+    .footer-col ul{
+
+        align-items:center;
+
+    }
+
+
+    .footer-col li{
+
+        justify-content:center;
+
+        text-align:center;
+
+    }
+
+
+    .social{
+
+        justify-content:center;
+
+    }
+
+
+    .footer-logo{
+
+        margin:0 auto;
+
+    }
+
+}
+
+
+@media (max-width:576px){
+
+    .footer{
+
+        padding:55px 0 20px;
+
+    }
+
+
+    .footer-logo{
+
+        width:135px;
+
+    }
+
+
+    .footer-bottom p{
+
+        font-size:.67rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    MENU MOBILE
+========================================================== */
+
+@media (max-width:992px){
+
+    .menu-mobile{
+
+        display:flex;
+
+    }
+
+}
+
+
+@media (min-width:993px){
+
+    .menu-mobile{
+
+        display:none;
+
+    }
+
+
+    .menu-overlay{
+
+        display:none !important;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULARES MUITO PEQUENOS
+========================================================== */
+
+@media (max-width:360px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+
+    .hero-content h1{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .section-title h2{
+
+        font-size:1.55rem;
+
+    }
+
+
+    .historias-title h2,
+
+    .programas .section-title h2,
+
+    .jornada .section-title h2,
+
+    .diferenciais .section-title h2{
+
+        font-size:1.55rem;
+
+    }
+
+
+    .stat-card{
+
+        gap:12px;
+
+        padding:16px;
+
+    }
+
+
+    .stat-icon{
+
+        width:48px;
+
+        height:48px;
+
+        min-width:48px;
+
+    }
+
+
+    .card-info{
+
+        padding:20px;
+
+    }
+
+
+    .programa-card,
+
+    .diferencial-card{
+
+        padding:21px;
+
+    }
+
+}

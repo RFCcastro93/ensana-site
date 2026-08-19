@@ -1,0 +1,708 @@
+/* ==========================================================
+                    PROGRAMAS ENSANA
+========================================================== */
+
+.programas{
+
+    position:relative;
+
+    padding:120px 0;
+
+    background:
+    linear-gradient(
+        180deg,
+        #F5FAFF 0%,
+        #EEF7FD 100%
+    );
+
+    overflow:hidden;
+
+}
+
+
+/* ==========================================================
+                    DECORAÇÕES
+========================================================== */
+
+.programas::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:430px;
+
+    height:430px;
+
+    border-radius:50%;
+
+    background:
+        rgba(122,195,106,.07);
+
+    top:-210px;
+
+    left:-170px;
+
+}
+
+
+.programas::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:360px;
+
+    height:360px;
+
+    border-radius:50%;
+
+    background:
+        rgba(246,183,139,.07);
+
+    right:-160px;
+
+    bottom:-180px;
+
+}
+
+
+.programas .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+/* ==========================================================
+                    TÍTULO
+========================================================== */
+
+.programas .section-title{
+
+    max-width:780px;
+
+    margin:0 auto 65px;
+
+    text-align:center;
+
+}
+
+
+.programas .section-title span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    padding:9px 18px;
+
+    border-radius:999px;
+
+    background:#FFF5EA;
+
+    color:#E48A4D;
+
+    font-size:.72rem;
+
+    font-weight:700;
+
+    letter-spacing:.06em;
+
+}
+
+
+.programas .section-title h2{
+
+    margin:20px 0 18px;
+
+    color:#243444;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:2.65rem;
+
+    line-height:1.18;
+
+    letter-spacing:-.5px;
+
+}
+
+
+.programas .section-title p{
+
+    max-width:700px;
+
+    margin:0 auto;
+
+    color:#6B7280;
+
+    font-size:.98rem;
+
+    line-height:1.8;
+
+}
+
+
+/* ==========================================================
+                    GRID
+========================================================== */
+
+.programas-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:24px;
+
+}
+
+
+/* ==========================================================
+                    CARD
+========================================================== */
+
+.programa-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    min-width:0;
+
+    min-height:380px;
+
+    padding:35px 30px 30px;
+
+    background:#FFFFFF;
+
+    border-radius:30px;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+        0 18px 50px rgba(31,74,54,.07);
+
+    overflow:hidden;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+
+}
+
+
+.programa-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+        0 30px 70px rgba(31,74,54,.12);
+
+}
+
+
+/* ==========================================================
+                    LINHA SUPERIOR
+========================================================== */
+
+.programa-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    transform:scaleX(0);
+
+    transform-origin:left;
+
+    transition:.35s;
+
+}
+
+
+.programa-card:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+
+.programa-card:nth-child(1)::before{
+
+    background:#46A66F;
+
+}
+
+
+.programa-card:nth-child(2)::before{
+
+    background:#4A8EDC;
+
+}
+
+
+.programa-card:nth-child(3)::before{
+
+    background:#F28A45;
+
+}
+
+
+.programa-card:nth-child(4)::before{
+
+    background:#8B70C7;
+
+}
+
+
+/* ==========================================================
+                    ÍCONE
+========================================================== */
+
+.programa-icon{
+
+    width:76px;
+
+    height:76px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:27px;
+
+    border-radius:23px;
+
+    background:#EAF8F0;
+
+    color:#46A66F;
+
+    font-size:29px;
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+}
+
+
+.programa-card:hover
+.programa-icon{
+
+    transform:
+        rotate(-6deg)
+        scale(1.06);
+
+    box-shadow:
+        0 15px 30px rgba(70,166,111,.18);
+
+}
+
+
+/* ==========================================================
+                    CORES DOS ÍCONES
+========================================================== */
+
+
+/* TEA */
+
+.programa-card:nth-child(1)
+.programa-icon{
+
+    background:#EAF8F0;
+
+    color:#46A66F;
+
+}
+
+
+/* DESENVOLVIMENTO ESCOLAR */
+
+.programa-card:nth-child(2)
+.programa-icon{
+
+    background:#EEF6FF;
+
+    color:#4A8EDC;
+
+}
+
+
+/* SAÚDE EMOCIONAL */
+
+.programa-card:nth-child(3)
+.programa-icon{
+
+    background:#FFF2E7;
+
+    color:#F28A45;
+
+}
+
+
+/* FAMÍLIA */
+
+.programa-card:nth-child(4)
+.programa-icon{
+
+    background:#F3EEFF;
+
+    color:#8B70C7;
+
+}
+
+
+/* ==========================================================
+                    TÍTULO DO CARD
+========================================================== */
+
+.programa-card h3{
+
+    margin:0 0 15px;
+
+    color:#243444;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1.25rem;
+
+    line-height:1.35;
+
+}
+
+
+/* ==========================================================
+                    TEXTO
+========================================================== */
+
+.programa-card p{
+
+    margin:0 0 25px;
+
+    color:#6B7280;
+
+    font-size:.86rem;
+
+    line-height:1.8;
+
+    flex:1;
+
+}
+
+
+/* ==========================================================
+                    LINK
+========================================================== */
+
+.programa-card a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    align-self:flex-start;
+
+    gap:9px;
+
+    color:#4EA56D;
+
+    font-size:.77rem;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+.programa-card a:hover{
+
+    gap:14px;
+
+}
+
+
+.programa-card a i{
+
+    font-size:.7rem;
+
+}
+
+
+/* ==========================================================
+                    DETALHE INFANTIL
+========================================================== */
+
+.programa-card::after{
+
+    content:"✦";
+
+    position:absolute;
+
+    right:22px;
+
+    bottom:18px;
+
+    color:rgba(70,166,111,.12);
+
+    font-size:45px;
+
+    transform:rotate(12deg);
+
+    transition:.35s;
+
+}
+
+
+.programa-card:hover::after{
+
+    transform:
+        rotate(25deg)
+        scale(1.15);
+
+    color:rgba(70,166,111,.20);
+
+}
+
+
+/* ==========================================================
+                    TABLET GRANDE
+========================================================== */
+
+@media(max-width:1200px){
+
+    .programas-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:24px;
+
+    }
+
+
+    .programa-card{
+
+        min-height:350px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TABLET
+========================================================== */
+
+@media(max-width:992px){
+
+    .programas{
+
+        padding:95px 0;
+
+    }
+
+
+    .programas .section-title{
+
+        margin-bottom:50px;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+
+    .programa-card{
+
+        padding:30px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+    .programas{
+
+        padding:85px 0;
+
+    }
+
+
+    .programas-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+
+    .programas .section-title{
+
+        margin-bottom:45px;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .programas .section-title p{
+
+        font-size:.91rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .programa-card{
+
+        min-height:auto;
+
+        padding:28px;
+
+    }
+
+
+    .programa-icon{
+
+        width:70px;
+
+        height:70px;
+
+        font-size:27px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULAR
+========================================================== */
+
+@media(max-width:576px){
+
+    .programas{
+
+        padding:75px 0;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .programas .section-title span{
+
+        font-size:.65rem;
+
+        padding:8px 14px;
+
+    }
+
+
+    .programa-card{
+
+        border-radius:26px;
+
+        padding:25px;
+
+    }
+
+
+    .programa-card h3{
+
+        font-size:1.18rem;
+
+    }
+
+
+    .programa-card p{
+
+        font-size:.84rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULARES PEQUENOS
+========================================================== */
+
+@media(max-width:420px){
+
+    .programas{
+
+        padding:65px 0;
+
+    }
+
+
+    .programas .section-title h2{
+
+        font-size:1.65rem;
+
+    }
+
+
+    .programa-icon{
+
+        width:64px;
+
+        height:64px;
+
+        border-radius:20px;
+
+        font-size:24px;
+
+    }
+
+}

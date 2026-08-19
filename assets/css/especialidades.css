@@ -1,0 +1,1188 @@
+/* ==========================================================
+                    ESPECIALIDADES ENSANA
+========================================================== */
+
+
+/* ==========================================================
+                    SEÇÃO PRINCIPAL
+========================================================== */
+
+.especialidades{
+
+    position:relative;
+
+    padding:120px 0;
+
+    background:
+    linear-gradient(
+        180deg,
+        #F3FAF5 0%,
+        #EDF8F1 100%
+    );
+
+    overflow:hidden;
+
+}
+
+
+
+
+/* ==========================================================
+                    ELEMENTOS DECORATIVOS
+========================================================== */
+
+.especialidades::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:550px;
+
+    height:550px;
+
+    border-radius:50%;
+
+    background:
+        rgba(122,195,106,.08);
+
+    top:-220px;
+
+    right:-180px;
+
+}
+
+
+.especialidades::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:
+        rgba(112,185,132,.06);
+
+    bottom:-180px;
+
+    left:-150px;
+
+}
+
+
+.especialidades .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+/* ==========================================================
+                    ESTATÍSTICAS
+========================================================== */
+
+.stats-container{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:22px;
+
+    margin-bottom:75px;
+
+}
+
+
+/* ==========================================================
+                    CARD DE ESTATÍSTICA
+========================================================== */
+
+.stat-card{
+
+    min-width:0;
+
+    background:#FFFFFF;
+
+    border-radius:24px;
+
+    padding:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    border:1px solid rgba(70,166,111,.08);
+
+    box-shadow:
+        0 15px 40px rgba(31,74,54,.07);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 25px 55px rgba(31,74,54,.11);
+
+}
+
+
+/* ==========================================================
+                    ÍCONE DAS ESTATÍSTICAS
+========================================================== */
+
+.stat-icon{
+
+    width:58px;
+
+    height:58px;
+
+    min-width:58px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:21px;
+
+    flex-shrink:0;
+
+}
+
+
+.stat-icon.green{
+
+    background:#EAF8F0;
+
+    color:#46A66F;
+
+}
+
+
+.stat-icon.blue{
+
+    background:#EEF6FF;
+
+    color:#4A8EDC;
+
+}
+
+
+.stat-icon.orange{
+
+    background:#FFF2E7;
+
+    color:#F28A45;
+
+}
+
+
+/* ==========================================================
+                    CONTEÚDO DAS ESTATÍSTICAS
+========================================================== */
+
+.stat-content{
+
+    min-width:0;
+
+}
+
+
+.stat-content span{
+
+    display:block;
+
+    color:#82918A;
+
+    font-size:.72rem;
+
+    font-weight:600;
+
+    margin-bottom:4px;
+
+}
+
+
+.stat-content h3{
+
+    margin:0 0 4px;
+
+    color:#243444;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1.45rem;
+
+    line-height:1.1;
+
+}
+
+
+.stat-content p{
+
+    margin:0;
+
+    color:#7A8782;
+
+    font-size:.70rem;
+
+    line-height:1.4;
+
+}
+
+
+/* ==========================================================
+                    TÍTULO DA SEÇÃO
+========================================================== */
+
+.especialidades .section-title{
+
+    max-width:720px;
+
+    margin:0 auto 45px;
+
+    text-align:center;
+
+}
+
+
+.especialidades .section-title span{
+
+    display:inline-block;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    background:#EAF8F0;
+
+    color:#46A66F;
+
+    font-size:.72rem;
+
+    font-weight:700;
+
+    letter-spacing:.06em;
+
+}
+
+
+.especialidades .section-title h2{
+
+    margin-top:18px;
+
+    margin-bottom:18px;
+
+    color:#223344;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:2.5rem;
+
+    line-height:1.15;
+
+}
+
+
+.especialidades .section-title p{
+
+    margin:0;
+
+    color:#667085;
+
+    font-size:.95rem;
+
+    line-height:1.7;
+
+}
+
+
+/* ==========================================================
+                    SWIPER
+========================================================== */
+
+.especialidadesSwiper{
+
+    padding:20px 10px 80px;
+
+    overflow:visible;
+
+}
+
+
+.especialidadesSwiper .swiper-wrapper{
+
+    align-items:stretch;
+
+}
+
+
+.especialidadesSwiper .swiper-slide{
+
+    height:auto;
+
+    display:flex;
+
+    transition:.45s ease;
+
+}
+
+
+/* ==========================================================
+                    CARD DE ESPECIALIDADE
+========================================================== */
+
+.especialidade-card{
+
+    width:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#FFFFFF;
+
+    border-radius:32px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.08);
+
+    transition:.45s ease;
+
+}
+
+
+.especialidade-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+        0 35px 80px rgba(0,0,0,.12);
+
+}
+
+
+/* ==========================================================
+                    IMAGEM
+========================================================== */
+
+.card-image{
+
+    position:relative;
+
+    height:320px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    background:
+        linear-gradient(
+            180deg,
+            #F9FDFB,
+            #EDF8F3
+        );
+
+    overflow:hidden;
+
+}
+
+
+.card-image img{
+
+    width:88%;
+
+    max-width:240px;
+
+    transition:.45s;
+
+}
+
+
+.especialidade-card:hover
+.card-image img{
+
+    transform:
+        translateY(-8px)
+        scale(1.05);
+
+}
+
+
+/* ==========================================================
+                    BADGE
+========================================================== */
+
+.card-badge{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    padding:8px 18px;
+
+    border-radius:999px;
+
+    background:#FFFFFF;
+
+    color:#46A66F;
+
+    font-size:.80rem;
+
+    font-weight:700;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.08);
+
+}
+
+
+/* ==========================================================
+                    CONTEÚDO DO CARD
+========================================================== */
+
+.card-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+    padding:34px;
+
+}
+
+
+.card-info h3{
+
+    margin:0 0 16px;
+
+    color:#243444;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1.55rem;
+
+    line-height:1.3;
+
+}
+
+
+.card-info p{
+
+    color:#6B7280;
+
+    line-height:1.9;
+
+    margin:0 0 28px;
+
+    flex:1;
+
+}
+
+
+/* ==========================================================
+                    LINK
+========================================================== */
+
+.card-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#46A66F;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.30s;
+
+}
+
+
+.card-link:hover{
+
+    gap:16px;
+
+}
+
+
+.card-link i{
+
+    font-size:.9rem;
+
+}
+
+
+/* ==========================================================
+                    CARD CENTRAL DO SWIPER
+========================================================== */
+
+.especialidadesSwiper
+.swiper-slide-active{
+
+    transform:scale(1.03);
+
+    z-index:3;
+
+}
+
+
+.especialidadesSwiper
+.swiper-slide-prev,
+
+.especialidadesSwiper
+.swiper-slide-next{
+
+    opacity:.88;
+
+}
+
+
+/* ==========================================================
+                    PAGINAÇÃO
+========================================================== */
+
+.especialidadesSwiper
+.swiper-pagination{
+
+    margin-top:35px;
+
+    position:relative;
+
+}
+
+
+.especialidadesSwiper
+.swiper-pagination-bullet{
+
+    width:10px;
+
+    height:10px;
+
+    background:#C5D4CC;
+
+    opacity:1;
+
+}
+
+
+.especialidadesSwiper
+.swiper-pagination-bullet-active{
+
+    width:30px;
+
+    border-radius:999px;
+
+    background:#46A66F;
+
+}
+
+
+/* ==========================================================
+                    SETAS DO CARROSSEL
+========================================================== */
+
+.especialidadesSwiper
+.swiper-button-prev,
+
+.especialidadesSwiper
+.swiper-button-next{
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:50%;
+
+    background:#FFFFFF;
+
+    color:#46A66F;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.10);
+
+    transition:.3s;
+
+}
+
+
+.especialidadesSwiper
+.swiper-button-prev:hover,
+
+.especialidadesSwiper
+.swiper-button-next:hover{
+
+    background:#46A66F;
+
+    color:#FFFFFF;
+
+    transform:scale(1.08);
+
+}
+
+
+.especialidadesSwiper
+.swiper-button-prev::after,
+
+.especialidadesSwiper
+.swiper-button-next::after{
+
+    font-size:15px;
+
+    font-weight:900;
+
+}
+
+
+/* ==========================================================
+                    BOTÃO FINAL
+========================================================== */
+
+.especialidades-footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:10px;
+
+}
+
+
+.btn-especialidades{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 28px;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #46A66F,
+            #6CC184
+        );
+
+    color:#FFFFFF;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    box-shadow:
+        0 12px 30px rgba(70,166,111,.20);
+
+    transition:.35s;
+
+}
+
+
+.btn-especialidades:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 20px 45px rgba(70,166,111,.30);
+
+}
+
+
+/* ==========================================================
+                    CORES DOS CARDS
+========================================================== */
+
+
+/* ----------------------------------------------------------
+                    PEDIATRIA
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(1)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #F0FBF4,
+            #E3F7EB
+        );
+
+}
+
+
+/* ----------------------------------------------------------
+                    PSICOLOGIA
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(2)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #F6F0FF,
+            #EFE6FF
+        );
+
+}
+
+
+/* ----------------------------------------------------------
+                    FONOAUDIOLOGIA
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(3)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #EEF7FF,
+            #E4F1FF
+        );
+
+}
+
+
+/* ----------------------------------------------------------
+                    TERAPIA OCUPACIONAL
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(4)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFF5EC,
+            #FFECD9
+        );
+
+}
+
+
+/* ----------------------------------------------------------
+                    PSICOPEDAGOGIA
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(5)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFCEB,
+            #FFF7CF
+        );
+
+}
+
+
+/* ----------------------------------------------------------
+                    FISIOTERAPIA
+---------------------------------------------------------- */
+
+.swiper-slide:nth-child(6)
+.card-image{
+
+    background:
+        linear-gradient(
+            180deg,
+            #EDFDF6,
+            #DCF9EE
+        );
+
+}
+
+
+/* ==========================================================
+                    ANIMAÇÃO DOS MASCOTES
+========================================================== */
+
+@keyframes floatMascote{
+
+    0%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+.card-image img{
+
+    animation:
+        floatMascote 5s ease-in-out infinite;
+
+}
+
+
+/* ==========================================================
+                    TABLET / NOTEBOOK
+========================================================== */
+
+@media(max-width:1200px){
+
+    .stats-container{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap:20px;
+
+    }
+
+
+    .especialidades .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+
+    .card-image{
+
+        height:280px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TABLET
+========================================================== */
+
+@media(max-width:992px){
+
+    .especialidades{
+
+        padding:90px 0;
+
+    }
+
+
+    .stats-container{
+
+        margin-bottom:65px;
+
+    }
+
+
+    .card-image{
+
+        height:260px;
+
+    }
+
+
+    .card-info{
+
+        padding:28px;
+
+    }
+
+
+    .card-info h3{
+
+        font-size:1.35rem;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TABLET PEQUENO
+========================================================== */
+
+@media(max-width:768px){
+
+    .especialidades{
+
+        padding:80px 0;
+
+    }
+
+
+    .stats-container{
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+        margin-bottom:55px;
+
+    }
+
+
+    .stat-card{
+
+        padding:20px;
+
+    }
+
+
+    .especialidades .section-title{
+
+        margin-bottom:35px;
+
+    }
+
+
+    .especialidades .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .especialidades .section-title p{
+
+        font-size:.92rem;
+
+    }
+
+
+    .card-image{
+
+        height:240px;
+
+    }
+
+
+    .card-image img{
+
+        max-width:180px;
+
+    }
+
+
+    .card-info{
+
+        padding:24px;
+
+    }
+
+
+    .swiper-button-prev,
+
+    .swiper-button-next{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULAR
+========================================================== */
+
+@media(max-width:576px){
+
+    .especialidades{
+
+        padding:70px 0;
+
+    }
+
+
+    .especialidades::before{
+
+        width:300px;
+
+        height:300px;
+
+    }
+
+
+    .especialidades::after{
+
+        width:260px;
+
+        height:260px;
+
+    }
+
+
+    .especialidades .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .especialidades .section-title p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .card-image{
+
+        height:220px;
+
+    }
+
+
+    .card-image img{
+
+        max-width:160px;
+
+    }
+
+
+    .card-info h3{
+
+        font-size:1.2rem;
+
+    }
+
+
+    .card-info p{
+
+        font-size:.95rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .btn-especialidades{
+
+        width:100%;
+
+        max-width:330px;
+
+        padding:14px 20px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULARES PEQUENOS
+========================================================== */
+
+@media(max-width:420px){
+
+    .especialidades{
+
+        padding:60px 0;
+
+    }
+
+
+    .stat-card{
+
+        padding:18px;
+
+    }
+
+
+    .stat-icon{
+
+        width:52px;
+
+        height:52px;
+
+        min-width:52px;
+
+        font-size:19px;
+
+    }
+
+
+    .stat-content h3{
+
+        font-size:1.25rem;
+
+    }
+
+
+    .especialidades .section-title h2{
+
+        font-size:1.65rem;
+
+    }
+
+
+    .card-image{
+
+        height:205px;
+
+    }
+
+
+    .card-info{
+
+        padding:20px;
+
+    }
+
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Esta página da ENSANA está em construção. Em breve teremos novidades.">
+
+    <title>ENSANA | Em construção</title>
+
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- CSS PRINCIPAL -->
+
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css"
+    >
+
+    <!-- CSS DA PÁGINA -->
+
+    <link
+        rel="stylesheet"
+        href="assets/css/em-construcao.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         PÁGINA EM CONSTRUÇÃO
+    ====================================================== -->
+
+    <main class="construction-page">
+
+
+        <!-- FUNDO DECORATIVO -->
+
+        <div class="construction-decoration construction-green"></div>
+
+        <div class="construction-decoration construction-peach"></div>
+
+        <div class="construction-decoration construction-blue"></div>
+
+
+        <!-- CONTEÚDO -->
+
+        <div class="construction-content">
+
+
+            <!-- LOGO -->
+
+            <a href="index.html"
+               class="construction-logo">
+
+                <img
+                    src="assets/img/logo.png"
+                    alt="ENSANA"
+                >
+
+            </a>
+
+
+            <!-- URSINHO -->
+
+            <div class="construction-mascot">
+
+                <img
+                    src="assets/img/mascotes/urso-medico.png"
+                    alt="Mascote ENSANA"
+                >
+
+            </div>
+
+
+            <!-- ETIQUETA -->
+
+            <span class="construction-label">
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                EM CONSTRUÇÃO
+
+            </span>
+
+
+            <!-- TÍTULO -->
+
+            <h1>
+
+                <span id="construction-page-name">
+                    Esta página
+                </span>
+
+                <br>
+
+                está quase pronta! 💚
+
+            </h1>
+
+
+            <!-- TEXTO -->
+
+            <p class="construction-text">
+
+                Estamos preparando esta página com todo
+                carinho para oferecer uma experiência
+                completa para você e sua família.
+
+            </p>
+
+
+            <p class="construction-subtext">
+
+                Em breve teremos novidades por aqui. 🧸✨
+
+            </p>
+
+
+            <!-- PROGRESSO VISUAL -->
+
+            <div class="construction-progress">
+
+                <div class="construction-progress-bar">
+
+                    <span></span>
+
+                </div>
+
+                <small>
+                    Preparando novidades para você...
+                </small>
+
+            </div>
+
+
+            <!-- BOTÕES -->
+
+            <div class="construction-actions">
+
+
+                <a href="index.html"
+                   class="construction-btn construction-btn-primary">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Voltar para o início
+
+                </a>
+
+
+                <a href="index.html#contato"
+                   class="construction-btn construction-btn-secondary">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    Fale conosco
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const params = new URLSearchParams(window.location.search);
+
+            const pagina = params.get("pagina");
+
+            const titulo =
+                document.getElementById("construction-page-name");
+
+
+            if (pagina) {
+
+                titulo.textContent = pagina;
+
+                document.title = "ENSANA | " + pagina;
+
+            }
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

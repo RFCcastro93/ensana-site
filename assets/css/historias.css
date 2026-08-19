@@ -1,0 +1,919 @@
+/* ==========================================================
+                    HISTÓRIAS ENSANA
+========================================================== */
+
+.historias{
+
+    position:relative;
+
+    padding:120px 0 110px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFF9F5 0%,
+            #FFF2EA 100%
+        );
+
+    overflow:hidden;
+
+}
+
+
+/* ==========================================================
+                FORMAS DECORATIVAS
+========================================================== */
+
+.historias::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+        rgba(123,175,111,.08);
+
+    top:-210px;
+
+    right:-150px;
+
+    pointer-events:none;
+
+}
+
+
+.historias::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+
+    height:260px;
+
+    border-radius:50%;
+
+    background:
+        rgba(249,169,130,.08);
+
+    bottom:-140px;
+
+    left:-100px;
+
+    pointer-events:none;
+
+}
+
+
+/* ==========================================================
+                    CONTAINER
+========================================================== */
+
+.historias .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+/* ==========================================================
+                    TÍTULO
+========================================================== */
+
+.historias .section-title{
+
+    max-width:760px;
+
+    margin:0 auto 65px;
+
+    text-align:center;
+
+}
+
+
+.historias .section-title span{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:7px;
+
+    padding:7px 16px;
+
+    margin-bottom:18px;
+
+    border:1px solid rgba(245,140,100,.45);
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.72);
+
+    color:#E87545;
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+    letter-spacing:.06em;
+
+    text-transform:uppercase;
+
+}
+
+
+.historias .section-title h2{
+
+    margin:0 auto 18px;
+
+    max-width:720px;
+
+    color:#263842;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:clamp(
+        2.2rem,
+        4vw,
+        3.5rem
+    );
+
+    line-height:1.12;
+
+    font-weight:800;
+
+}
+
+
+.historias .section-title p{
+
+    max-width:700px;
+
+    margin:0 auto;
+
+    color:#71808A;
+
+    font-size:1rem;
+
+    line-height:1.75;
+
+}
+
+
+/* ==========================================================
+                GRID DAS HISTÓRIAS
+========================================================== */
+
+.historias-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:22px;
+
+    align-items:stretch;
+
+}
+
+
+/* ==========================================================
+                    CARD
+========================================================== */
+
+.historia-card{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    min-width:0;
+
+    overflow:hidden;
+
+    background:#FFFFFF;
+
+    border-radius:28px;
+
+    border:
+        1px solid rgba(35,52,69,.06);
+
+    box-shadow:
+        0 18px 45px rgba(38,56,66,.08);
+
+    transition:
+        transform .4s cubic-bezier(.22,1,.36,1),
+        box-shadow .4s ease;
+
+}
+
+
+.historia-card:hover{
+
+    transform:
+        translateY(-10px);
+
+    box-shadow:
+        0 28px 65px rgba(38,56,66,.14);
+
+}
+
+
+/* ==========================================================
+                ÁREA DO URSINHO
+========================================================== */
+
+.historia-card-image{
+
+    position:relative;
+
+    height:275px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+
+}
+
+
+/* ==========================================================
+            CORES DOS CARDS
+========================================================== */
+
+.historia-card:nth-child(1)
+.historia-card-image{
+
+    background:
+        linear-gradient(
+            145deg,
+            #EAF8F0,
+            #DDF3E7
+        );
+
+}
+
+
+.historia-card:nth-child(2)
+.historia-card-image{
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFF0E7,
+            #FFE3D5
+        );
+
+}
+
+
+.historia-card:nth-child(3)
+.historia-card-image{
+
+    background:
+        linear-gradient(
+            145deg,
+            #EDF7FF,
+            #DCEEFF
+        );
+
+}
+
+
+.historia-card:nth-child(4)
+.historia-card-image{
+
+    background:
+        linear-gradient(
+            145deg,
+            #F5F0FF,
+            #EAE0FF
+        );
+
+}
+
+
+/* ==========================================================
+                    URSINHO
+========================================================== */
+
+.historia-card-image img{
+
+    position:relative;
+
+    z-index:2;
+
+    width:auto;
+
+    height:220px;
+
+    max-width:88%;
+
+    object-fit:contain;
+
+    filter:
+        drop-shadow(
+            0 12px 12px rgba(0,0,0,.10)
+        );
+
+    transition:
+        transform .45s cubic-bezier(.22,1,.36,1);
+
+}
+
+
+.historia-card:hover
+.historia-card-image img{
+
+    transform:
+        translateY(-8px)
+        scale(1.05);
+
+}
+
+
+/* ==========================================================
+                ELEMENTOS DECORATIVOS
+========================================================== */
+
+.historia-card-image::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.35);
+
+    bottom:-75px;
+
+    left:-45px;
+
+}
+
+
+.historia-card-image::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.28);
+
+    top:-35px;
+
+    right:-25px;
+
+}
+
+
+/* ==========================================================
+                IDENTIFICAÇÃO
+========================================================== */
+
+.historia-tag{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    z-index:4;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:5px;
+
+    padding:7px 12px;
+
+    background:
+        rgba(255,255,255,.92);
+
+    border-radius:999px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,.06);
+
+    font-size:.68rem;
+
+    font-weight:700;
+
+    color:#40505A;
+
+}
+
+
+/* ==========================================================
+                    ÍCONE / CORAÇÃO
+========================================================== */
+
+.historia-heart{
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    z-index:4;
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.92);
+
+    color:#F48B78;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,.06);
+
+    font-size:16px;
+
+}
+
+
+/* ==========================================================
+                ÁREA DO TEXTO
+========================================================== */
+
+.historia-content{
+
+    position:relative;
+
+    display:flex;
+
+    flex-direction:column;
+
+    flex:1;
+
+    padding:28px 26px 26px;
+
+}
+
+
+.historia-content::before{
+
+    content:"“";
+
+    position:absolute;
+
+    top:-19px;
+
+    left:24px;
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#FFFFFF;
+
+    color:#74B879;
+
+    font-family:Georgia,serif;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,.07);
+
+}
+
+
+/* ==========================================================
+                ESPECIALIDADE
+========================================================== */
+
+.historia-especialidade{
+
+    margin-bottom:13px;
+
+    color:#62A86A;
+
+    font-size:.68rem;
+
+    font-weight:800;
+
+    letter-spacing:.08em;
+
+    text-transform:uppercase;
+
+}
+
+
+/* ==========================================================
+                    FRASE
+========================================================== */
+
+.historia-content h3{
+
+    margin:0 0 15px;
+
+    color:#263842;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1.16rem;
+
+    line-height:1.4;
+
+    font-weight:800;
+
+}
+
+
+.historia-content h3 strong{
+
+    color:#5EA968;
+
+}
+
+
+/* ==========================================================
+                    TEXTO
+========================================================== */
+
+.historia-content p{
+
+    margin:0 0 22px;
+
+    color:#71808A;
+
+    font-size:.88rem;
+
+    line-height:1.7;
+
+}
+
+
+/* ==========================================================
+                    LINK
+========================================================== */
+
+.historia-link{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:auto;
+
+    color:#48A66A;
+
+    font-size:.78rem;
+
+    font-weight:800;
+
+    text-decoration:none;
+
+    transition:
+        gap .25s ease,
+        color .25s ease;
+
+}
+
+
+.historia-link:hover{
+
+    gap:13px;
+
+    color:#2E8B51;
+
+}
+
+
+/* ==========================================================
+                BOTÃO FINAL
+========================================================== */
+
+.historias-footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:52px;
+
+}
+
+
+.btn-historias{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 25px;
+
+    border:1.5px solid #65AE70;
+
+    border-radius:999px;
+
+    background:#FFFFFF;
+
+    color:#4C9E5A;
+
+    font-size:.82rem;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+
+}
+
+
+.btn-historias:hover{
+
+    background:#65AE70;
+
+    color:#FFFFFF;
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(101,174,112,.22);
+
+}
+
+
+/* ==========================================================
+                    ANIMAÇÃO
+========================================================== */
+
+.historia-card{
+
+    animation:
+        historiaCardIn
+        .7s
+        cubic-bezier(.22,1,.36,1)
+        both;
+
+}
+
+
+.historia-card:nth-child(1){
+
+    animation-delay:.05s;
+
+}
+
+
+.historia-card:nth-child(2){
+
+    animation-delay:.12s;
+
+}
+
+
+.historia-card:nth-child(3){
+
+    animation-delay:.19s;
+
+}
+
+
+.historia-card:nth-child(4){
+
+    animation-delay:.26s;
+
+}
+
+
+@keyframes historiaCardIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TABLET
+========================================================== */
+
+@media (max-width:1100px){
+
+    .historias{
+
+        padding:100px 0;
+
+    }
+
+
+    .historias-grid{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        gap:20px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media (max-width:700px){
+
+    .historias{
+
+        padding:85px 0;
+
+    }
+
+
+    .historias .section-title{
+
+        margin-bottom:45px;
+
+    }
+
+
+    .historias .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+
+    .historias .section-title p{
+
+        font-size:.88rem;
+
+    }
+
+
+    .historias-grid{
+
+        grid-template-columns:1fr;
+
+        max-width:430px;
+
+        margin:0 auto;
+
+    }
+
+
+    .historia-card-image{
+
+        height:255px;
+
+    }
+
+
+    .historia-card-image img{
+
+        height:205px;
+
+    }
+
+
+    .historia-content{
+
+        padding:
+            28px
+            23px
+            25px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                MOBILE PEQUENO
+========================================================== */
+
+@media (max-width:480px){
+
+    .historias{
+
+        padding:
+            70px 0;
+
+    }
+
+
+    .historias .section-title h2{
+
+        font-size:1.75rem;
+
+    }
+
+
+    .historia-card{
+
+        border-radius:23px;
+
+    }
+
+
+    .historia-card-image{
+
+        height:235px;
+
+    }
+
+
+    .historia-card-image img{
+
+        height:190px;
+
+    }
+
+
+    .historia-content h3{
+
+        font-size:1.05rem;
+
+    }
+
+
+    .historia-content p{
+
+        font-size:.84rem;
+
+    }
+
+}

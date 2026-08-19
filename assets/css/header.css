@@ -1,0 +1,587 @@
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:9999;
+
+    transition:all .35s ease;
+
+    padding:22px 0;
+
+    background:transparent;
+
+}
+
+.header.scrolled{
+
+    background:rgba(255,255,255,.96);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    padding:14px 0;
+
+}
+
+.header .container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/* ==========================================================
+   LOGO
+========================================================== */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.logo img{
+
+    height:62px;
+
+    width:auto;
+
+    transition:.35s;
+
+}
+
+.header.scrolled .logo img{
+
+    height:54px;
+
+}
+
+/* ==========================================================
+   MENU DESKTOP
+========================================================== */
+
+.menu{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.menu ul{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:40px;
+
+}
+
+.menu a{
+
+    position:relative;
+
+    font-weight:600;
+
+    color:var(--text);
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    color:var(--primary);
+
+}
+
+.menu a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.3s;
+
+}
+
+.menu a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+   BOTÃO HEADER
+========================================================== */
+
+.btn-header{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:14px 26px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:.35s;
+
+}
+
+.btn-header:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+/* ==========================================================
+   MENU MOBILE
+========================================================== */
+
+.menu-mobile{
+
+    display:none;
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    box-shadow:var(--shadow-sm);
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+}
+
+.menu-mobile i{
+
+    font-size:24px;
+
+    color:var(--text);
+
+}
+
+/* ==========================================================
+   OVERLAY MENU MOBILE
+========================================================== */
+
+.menu-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(8px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.35s ease;
+
+    z-index:9998;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.menu-overlay.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+/* ==========================================================
+   PAINEL MOBILE
+========================================================== */
+
+.mobile-nav{
+
+    width:100%;
+
+    max-width:380px;
+
+    height:100vh;
+
+    background:#fff;
+
+    padding:40px 35px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    transform:translateX(100%);
+
+    transition:.35s ease;
+
+    box-shadow:-10px 0 35px rgba(0,0,0,.12);
+
+}
+
+.menu-overlay.active .mobile-nav{
+
+    transform:translateX(0);
+
+}
+
+/* ==========================================================
+   BOTÃO FECHAR
+========================================================== */
+
+.close-menu{
+
+    align-self:flex-end;
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:14px;
+
+    background:#f5f5f5;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.close-menu:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+.close-menu i{
+
+    font-size:24px;
+
+}
+
+/* ==========================================================
+   LINKS MENU MOBILE
+========================================================== */
+
+.mobile-nav ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    margin:50px 0;
+
+}
+
+.mobile-nav ul li{
+
+    width:100%;
+
+}
+
+.mobile-nav ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    padding:18px 20px;
+
+    border-radius:14px;
+
+    font-size:1.05rem;
+
+    font-weight:600;
+
+    color:var(--text);
+
+    transition:.3s;
+
+}
+
+.mobile-nav ul li a:hover{
+
+    background:#eef8eb;
+
+    color:var(--primary);
+
+    padding-left:28px;
+
+}
+
+/* ==========================================================
+   BOTÃO MENU MOBILE
+========================================================== */
+
+.mobile-nav .hero-btn{
+
+    margin-top:auto;
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+/* ==========================================================
+   RESPONSIVIDADE
+========================================================== */
+
+@media (max-width:1100px){
+
+    .menu{
+
+        display:none;
+
+    }
+
+    .btn-header{
+
+        display:none;
+
+    }
+
+    .menu-mobile{
+
+        display:flex;
+
+    }
+
+}
+
+@media (max-width:992px){
+
+    .header{
+
+        padding:18px 0;
+
+    }
+
+    .header.scrolled{
+
+        padding:12px 0;
+
+    }
+
+    .logo img{
+
+        height:56px;
+
+    }
+
+    .header.scrolled .logo img{
+
+        height:50px;
+
+    }
+
+    .mobile-nav{
+
+        max-width:360px;
+
+        padding:35px 28px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .header{
+
+        padding:16px 0;
+
+    }
+
+    .logo img{
+
+        height:50px;
+
+    }
+
+    .header.scrolled .logo img{
+
+        height:46px;
+
+    }
+
+    .menu-mobile{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+    .menu-mobile i{
+
+        font-size:22px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .mobile-nav{
+
+        max-width:100%;
+
+        width:100%;
+
+        padding:30px 24px;
+
+    }
+
+    .mobile-nav ul{
+
+        margin:40px 0;
+
+    }
+
+    .mobile-nav ul li a{
+
+        padding:16px 18px;
+
+        font-size:1rem;
+
+    }
+
+    .close-menu{
+
+        width:46px;
+
+        height:46px;
+
+    }
+
+}
+
+/* ==========================================================
+   ESTADOS
+========================================================== */
+
+body.menu-open{
+
+    overflow:hidden;
+
+}
+
+.header.hide{
+
+    transform:translateY(-100%);
+
+}
+
+.header.show{
+
+    transform:translateY(0);
+
+}
+
+/* ==========================================================
+   ANIMAÇÃO DE ENTRADA
+========================================================== */
+
+@keyframes headerFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.header{
+
+    animation:headerFade .6s ease;
+
+}
+
+/* ==========================================================
+   AJUSTES DE ACESSIBILIDADE
+========================================================== */
+
+.menu a:focus-visible,
+.mobile-nav a:focus-visible,
+.btn-header:focus-visible,
+.menu-mobile:focus-visible,
+.close-menu:focus-visible{
+
+    outline:3px solid var(--secondary);
+
+    outline-offset:4px;
+
+    border-radius:10px;
+
+}

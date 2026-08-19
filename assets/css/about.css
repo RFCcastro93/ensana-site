@@ -1,0 +1,978 @@
+/* ==========================================================
+   ABOUT — QUEM SOMOS
+========================================================== */
+
+.about {
+
+    position: relative;
+
+    /*
+       O About sobe levemente sobre o final do Hero.
+       O topo fica transparente para permitir que as cores
+       do Hero continuem visualmente para esta seção.
+    */
+    margin-top: -70px;
+
+    /*
+       Compensa o deslocamento para que o conteúdo continue
+       praticamente na mesma posição vertical.
+    */
+    padding-top: 170px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(255,255,255,0) 0px,
+            rgba(255,253,251,0.18) 60px,
+            rgba(255,255,255,0.72) 150px,
+            #ffffff 260px
+        );
+
+    overflow: hidden;
+
+    z-index: 2;
+
+}
+
+/* ==========================================================
+   TRANSIÇÃO HERO → ABOUT
+   CONEXÃO VISUAL ENTRE AS DUAS SEÇÕES
+========================================================== */
+
+.about::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 260px;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+    background:
+
+        /* PÊSSEGO — continuação do lado esquerdo do Hero */
+        radial-gradient(
+            ellipse 50% 95% at 8% 0%,
+            rgba(248, 171, 139, 0.22) 0%,
+            rgba(248, 171, 139, 0.12) 32%,
+            rgba(248, 171, 139, 0.04) 58%,
+            transparent 80%
+        ),
+
+        /* VERDE — continuação do lado direito do Hero */
+        radial-gradient(
+            ellipse 50% 95% at 92% 0%,
+            rgba(145, 201, 133, 0.20) 0%,
+            rgba(145, 201, 133, 0.11) 32%,
+            rgba(145, 201, 133, 0.04) 58%,
+            transparent 80%
+        ),
+
+        /* LUZ CENTRAL */
+        radial-gradient(
+            ellipse 45% 65% at 50% 0%,
+            rgba(255, 226, 197, 0.08) 0%,
+            transparent 72%
+        );
+
+    filter: blur(3px);
+
+}
+
+
+/* ==========================================================
+   LUZ CENTRAL SUAVE
+========================================================== */
+
+.about::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 50%;
+
+    width: 760px;
+    height: 190px;
+
+    transform: translateX(-50%);
+
+    pointer-events: none;
+
+    z-index: 0;
+
+    background:
+        radial-gradient(
+            ellipse,
+            rgba(255, 218, 177, 0.09) 0%,
+            rgba(255, 218, 177, 0.035) 42%,
+            transparent 74%
+        );
+
+    filter: blur(28px);
+
+}
+
+
+/* ==========================================================
+   CONTEÚDO ACIMA DA TRANSIÇÃO
+========================================================== */
+
+.about .container{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.about-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+   IMAGEM
+========================================================== */
+
+/* ==========================================================
+        FOTO — ILUMINAÇÃO ENSANA
+========================================================== */
+
+.about-image {
+    position: relative;
+    z-index: 2;
+
+    /* IMPORTANTE:
+       permite que o brilho ultrapasse os limites */
+    overflow: visible;
+}
+
+
+.about-image img {
+
+    position: relative;
+    z-index: 2;
+
+    display: block;
+
+    width: 100%;
+
+    border-radius: 32px;
+
+    box-shadow:
+
+        /* sombra da imagem */
+        0 25px 55px
+        rgba(35, 52, 69, 0.12),
+
+        /* ✨ brilho dourado principal */
+        0 0 55px
+        rgba(255, 205, 105, 0.45),
+
+        /* ✨ halo dourado */
+        0 0 110px
+        rgba(255, 205, 105, 0.28),
+
+        /* ✨ halo externo */
+        0 0 170px
+        rgba(255, 220, 140, 0.16),
+
+        /* toque pêssego */
+        25px 25px 100px
+        rgba(245, 154, 120, 0.18);
+
+    animation:
+        ensanaImageGlow
+        5s
+        ease-in-out
+        infinite;
+
+    transition:
+        transform .4s ease,
+        box-shadow .5s ease;
+}
+
+
+/* ==========================================================
+        HOVER — GLOW FICA MAIS VIVO
+========================================================== */
+
+.about-image:hover img {
+
+    transform:
+        translateY(-4px);
+
+    box-shadow:
+
+        0 30px 60px
+        rgba(35, 52, 69, 0.13),
+
+        0 0 85px
+        rgba(112, 180, 111, 0.34),
+
+        0 0 155px
+        rgba(112, 180, 111, 0.16),
+
+        25px 20px 100px
+        rgba(245, 154, 120, 0.16);
+
+}
+
+
+/* ==========================================================
+        ANIMAÇÃO SUAVE DO BRILHO
+========================================================== */
+
+@keyframes ensanaImageGlow {
+
+    0%,
+    100% {
+
+        box-shadow:
+
+            0 25px 55px
+            rgba(35, 52, 69, 0.12),
+
+            0 0 55px
+            rgba(255, 205, 105, 0.38),
+
+            0 0 110px
+            rgba(255, 205, 105, 0.22),
+
+            0 0 170px
+            rgba(255, 220, 140, 0.12),
+
+            25px 25px 100px
+            rgba(245, 154, 120, 0.15);
+    }
+
+    50% {
+
+        box-shadow:
+
+            0 25px 55px
+            rgba(35, 52, 69, 0.12),
+
+            0 0 75px
+            rgba(255, 205, 105, 0.55),
+
+            0 0 140px
+            rgba(255, 205, 105, 0.32),
+
+            0 0 200px
+            rgba(255, 220, 140, 0.18),
+
+            25px 25px 115px
+            rgba(245, 154, 120, 0.22);
+    }
+}
+
+/* ==========================================================
+   TEXTO
+========================================================== */
+
+.about-content h3{
+
+    font-size:2rem;
+
+    margin-bottom:24px;
+
+    line-height:1.3;
+
+}
+
+.about-content p{
+
+    margin-bottom:25px;
+
+    line-height:1.9;
+
+    color:var(--text-light);
+
+}
+
+/* ==========================================================
+   LISTA DE DIFERENCIAIS
+========================================================== */
+
+.about-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.about-list div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:18px 22px;
+
+    background:#fff;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    border-radius:18px;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+    font-weight:600;
+
+    color:var(--text);
+
+}
+
+.about-list div:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-md);
+
+    border-color:rgba(123,175,111,.25);
+
+}
+
+.about-list i{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:rgba(123,175,111,.12);
+
+    color:var(--primary);
+
+    font-size:18px;
+
+    flex-shrink:0;
+
+}
+
+/* ==========================================================
+   ANIMAÇÕES
+========================================================== */
+
+.about-content,
+.about-image{
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* ==========================================================
+   RESPONSIVIDADE
+========================================================== */
+
+@media (max-width:992px){
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+
+    }
+
+    .about-content{
+
+        text-align:center;
+
+    }
+
+    .about-list{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .about{
+
+        padding:80px 0;
+
+    }
+
+    .about-content h3{
+
+        font-size:1.8rem;
+
+    }
+
+    .about-list{
+
+        grid-template-columns:1fr;
+
+        gap:15px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .about {
+
+        margin-top: -30px;
+
+        padding-top: 110px;
+
+    }
+
+    .about-image img{
+
+        border-radius:22px;
+
+    }
+
+    .about-image::before,
+    .about-image::after{
+
+        display:none;
+
+    }
+
+    .about-content h3{
+
+        font-size:1.6rem;
+
+    }
+
+    .about-content p{
+
+        font-size:.98rem;
+
+    }
+
+    .about-list div{
+
+        padding:16px 18px;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+.about-highlight-title{
+
+    color:#263842;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:clamp(
+        2rem,
+        3vw,
+        2.8rem
+    );
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+
+.about-highlight-title span{
+
+    color:#F59A78;
+
+    position:relative;
+
+}
+
+
+.about-highlight-title span::after{
+
+    position:absolute;
+
+    left:0;
+
+    right:0;
+
+    bottom:-5px;
+
+    height:7px;
+
+    border-radius:999px;
+
+    background:
+        rgba(245,154,120,.18);
+
+    transform:
+        rotate(-2deg);
+
+}
+
+/* ==========================================================
+                CARDS — QUEM SOMOS
+========================================================== */
+
+.about-features{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap:18px;
+
+    margin-top:30px;
+
+}
+
+
+.about-feature{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    min-height:100px;
+
+    padding:20px;
+
+    background:
+        rgba(255,255,255,.92);
+
+    border:
+        1px solid rgba(35,52,69,.06);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 12px 30px rgba(35,52,69,.06);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+
+}
+
+
+.about-feature:hover{
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 18px 40px rgba(35,52,69,.10);
+
+    border-color:
+        rgba(112,180,111,.20);
+
+}
+
+
+/* ==========================================================
+                    ÍCONE
+========================================================== */
+
+.about-feature-icon{
+
+    width:44px;
+
+    height:44px;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:14px;
+
+    background:#EAF7ED;
+
+    color:#70B46F;
+
+    font-size:17px;
+
+    transition:
+        transform .3s ease,
+        background .3s ease;
+
+}
+
+
+.about-feature:hover
+.about-feature-icon{
+
+    transform:
+        scale(1.08)
+        rotate(-4deg);
+
+    background:#DDF1E1;
+
+}
+
+
+/* ==========================================================
+                    CONTEÚDO
+========================================================== */
+
+.about-feature-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+    padding-top:1px;
+
+}
+
+
+.about-feature-content strong{
+
+    color:#263842;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:.9rem;
+
+    line-height:1.25;
+
+    font-weight:700;
+
+}
+
+
+.about-feature-content span{
+
+    color:#71808A;
+
+    font-family:'Inter',sans-serif;
+
+    font-size:.72rem;
+
+    line-height:1.55;
+
+}
+
+
+/* ==========================================================
+                    CORES DOS ÍCONES
+========================================================== */
+
+/* Atendimento */
+
+.about-feature:nth-child(1)
+.about-feature-icon{
+
+    background:#EAF7ED;
+
+    color:#70B46F;
+
+}
+
+
+/* Equipe */
+
+.about-feature:nth-child(2)
+.about-feature-icon{
+
+    background:#EEF6FF;
+
+    color:#4D91D9;
+
+}
+
+
+/* Ambiente */
+
+.about-feature:nth-child(3)
+.about-feature-icon{
+
+    background:#FFF3EA;
+
+    color:#F18B55;
+
+}
+
+
+/* Desenvolvimento */
+
+.about-feature:nth-child(4)
+.about-feature-icon{
+
+    background:#F2EEFF;
+
+    color:#8069C8;
+
+}
+
+
+/* ==========================================================
+                    TABLET
+========================================================== */
+
+@media (max-width:900px){
+
+    .about-features{
+
+        gap:14px;
+
+    }
+
+
+    .about-feature{
+
+        padding:17px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media (max-width:650px){
+
+    .about-features{
+
+        grid-template-columns:1fr;
+
+        gap:14px;
+
+    }
+
+
+    .about-feature{
+
+        min-height:auto;
+
+        padding:17px;
+
+    }
+
+
+    .about-feature-icon{
+
+        width:42px;
+
+        height:42px;
+
+        border-radius:13px;
+
+    }
+
+
+    .about-feature-content strong{
+
+        font-size:.86rem;
+
+    }
+
+
+    .about-feature-content span{
+
+        font-size:.72rem;
+
+    }
+
+}
+
+/* ==========================================================
+   ILUMINAÇÃO ATRÁS DA IMAGEM — QUEM SOMOS
+========================================================== */
+
+.about-image {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ==========================================================
+   GLOW PRINCIPAL — VERDE ENSANA
+========================================================== */
+
+.about-image::before {
+    content: "";
+
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(112, 180, 111, 0.28) 0%,
+            rgba(112, 180, 111, 0.16) 30%,
+            rgba(112, 180, 111, 0.07) 52%,
+            rgba(112, 180, 111, 0.02) 65%,
+            transparent 75%
+        );
+
+    filter: blur(18px);
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    animation:
+        aboutImageGlow 5s ease-in-out infinite;
+}
+
+
+/* ==========================================================
+   GLOW SECUNDÁRIO — PÊSSEGO
+========================================================== */
+
+.about-image::after {
+    content: "";
+
+    position: absolute;
+
+    width: 260px;
+    height: 260px;
+
+    left: -80px;
+    bottom: -70px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(245, 154, 120, 0.20) 0%,
+            rgba(245, 154, 120, 0.09) 40%,
+            rgba(245, 154, 120, 0.03) 62%,
+            transparent 75%
+        );
+
+    filter: blur(22px);
+
+    z-index: -1;
+
+    pointer-events: none;
+}
+
+
+/* ==========================================================
+   ANIMAÇÃO DO BRILHO
+========================================================== */
+
+@keyframes aboutImageGlow {
+
+    0%,
+    100% {
+
+        opacity: 0.72;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1);
+
+    }
+
+    50% {
+
+        opacity: 1;
+
+        transform:
+            translate(-50%, -50%)
+            scale(1.08);
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /*
+       No celular, reduzimos a sobreposição para evitar
+       que a seção seguinte suba demais sobre o Hero.
+    */
+    .about {
+
+        margin-top: -40px;
+
+        padding-top: 120px;
+
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(255,255,255,0) 0px,
+                rgba(255,253,251,0.20) 50px,
+                rgba(255,255,255,0.78) 125px,
+                #ffffff 210px
+            );
+
+    }
+
+    .about-image::before {
+
+        width: 360px;
+        height: 360px;
+
+        filter: blur(14px);
+
+    }
+
+    .about-image::after {
+
+        width: 180px;
+        height: 180px;
+
+        left: -50px;
+        bottom: -40px;
+
+        filter: blur(16px);
+
+    }
+
+}

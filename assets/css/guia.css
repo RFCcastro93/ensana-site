@@ -1,0 +1,538 @@
+/* ==========================================================
+                    GUIA ENSANA
+========================================================== */
+
+.ensana-guide{
+
+    position:fixed;
+
+    right:28px;
+
+    bottom:25px;
+
+    z-index:9990;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-end;
+
+    gap:8px;
+
+    pointer-events:none;
+
+}
+
+
+/* ==========================================================
+                    BALÃO
+========================================================== */
+
+.ensana-guide-bubble{
+
+    position:relative;
+
+    width:285px;
+
+    padding:18px 42px 18px 20px;
+
+    background:#FFFFFF;
+
+    border:1px solid rgba(70,166,111,.12);
+
+    border-radius:22px;
+
+    box-shadow:
+        0 15px 45px rgba(30,70,50,.16);
+
+    color:#304457;
+
+    font-family:'Inter',sans-serif;
+
+    font-size:.84rem;
+
+    line-height:1.55;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:
+        translateY(12px)
+        scale(.94);
+
+    transform-origin:bottom right;
+
+    transition:
+        opacity .35s ease,
+        transform .35s ease,
+        visibility .35s ease;
+
+    pointer-events:auto;
+
+}
+
+
+/* ==========================================================
+                    BALÃO ABERTO
+========================================================== */
+
+.ensana-guide.active
+.ensana-guide-bubble{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:
+        translateY(0)
+        scale(1);
+
+}
+
+
+/* ==========================================================
+                    PONTA DO BALÃO
+========================================================== */
+
+.ensana-guide-bubble::after{
+
+    content:"";
+
+    position:absolute;
+
+    right:35px;
+
+    bottom:-9px;
+
+    width:18px;
+
+    height:18px;
+
+    background:#FFFFFF;
+
+    border-right:1px solid rgba(70,166,111,.10);
+
+    border-bottom:1px solid rgba(70,166,111,.10);
+
+    transform:rotate(45deg);
+
+}
+
+
+/* ==========================================================
+                    BOTÃO FECHAR
+========================================================== */
+
+.ensana-guide-close{
+
+    position:absolute;
+
+    top:7px;
+
+    right:8px;
+
+    width:25px;
+
+    height:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:0;
+
+    border-radius:50%;
+
+    background:#F2F8F4;
+
+    color:#6E8A78;
+
+    font-size:17px;
+
+    line-height:1;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+
+}
+
+
+.ensana-guide-close:hover{
+
+    background:#E5F3EA;
+
+    color:#46A66F;
+
+    transform:rotate(90deg);
+
+}
+
+
+/* ==========================================================
+                    MASCOTE
+========================================================== */
+
+.ensana-guide-mascot{
+
+    position:relative;
+
+    width:200px;
+
+    height:200px;
+
+    padding:0;
+
+    border:0;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    pointer-events:auto;
+
+    filter:
+        drop-shadow(
+            0 14px 18px
+            rgba(0,0,0,.13)
+        );
+
+    animation:
+        guiaFloat 3.5s ease-in-out infinite;
+
+    transition:
+        transform .35s ease;
+
+}
+
+
+/* ==========================================================
+                    IMAGEM PNG
+========================================================== */
+
+.ensana-guide-mascot img{
+
+    display:block;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    opacity:1;
+
+    transform:
+        translateY(0)
+        scale(1)
+        rotate(0deg);
+
+    transition:
+        opacity .35s ease,
+        transform .35s cubic-bezier(.22,1,.36,1);
+
+}
+
+
+/* ==========================================================
+                    SAÍDA DO PERSONAGEM
+========================================================== */
+
+.ensana-guide-mascot.changing img{
+
+    opacity:0;
+
+    transform:
+        translateY(10px)
+        scale(.82)
+        rotate(-5deg);
+
+}
+
+
+/* ==========================================================
+                    ENTRADA DO NOVO PERSONAGEM
+========================================================== */
+
+.ensana-guide-mascot.entering img{
+
+    animation:
+        guiaEnter .55s cubic-bezier(.22,1,.36,1) forwards;
+
+}
+
+
+/* ==========================================================
+                    HOVER
+========================================================== */
+
+.ensana-guide-mascot:hover{
+
+    transform:
+        scale(1.08)
+        rotate(-3deg);
+
+}
+
+
+/* ==========================================================
+                    FLUTUAÇÃO
+========================================================== */
+
+@keyframes guiaFloat{
+
+    0%,
+    100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-8px);
+
+    }
+
+}
+
+
+/* ==========================================================
+                    ENTRADA DO PNG
+========================================================== */
+
+@keyframes guiaEnter{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+            translateY(12px)
+            scale(.82)
+            rotate(-5deg);
+
+    }
+
+    60%{
+
+        opacity:1;
+
+        transform:
+            translateY(-3px)
+            scale(1.05)
+            rotate(2deg);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1)
+            rotate(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+                    TROCA DO BALÃO
+========================================================== */
+
+.ensana-guide.changing
+.ensana-guide-bubble{
+
+    opacity:0;
+
+    transform:
+        translateY(8px)
+        scale(.94);
+
+}
+
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:768px){
+
+    .ensana-guide{
+
+        right:15px;
+
+        bottom:15px;
+
+    }
+
+
+    .ensana-guide-bubble{
+
+        width:245px;
+
+        padding:16px 38px 16px 17px;
+
+        font-size:.78rem;
+
+    }
+
+
+    .ensana-guide-mascot{
+
+        width:88px;
+
+        height:88px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    CELULAR PEQUENO
+========================================================== */
+
+@media(max-width:480px){
+
+    .ensana-guide{
+
+        right:10px;
+
+        bottom:10px;
+
+    }
+
+
+    .ensana-guide-bubble{
+
+        width:220px;
+
+        font-size:.74rem;
+
+    }
+
+
+    .ensana-guide-mascot{
+
+        width:100px;
+
+        height:100px;
+
+    }
+
+}
+
+
+/* ==========================================================
+                    REDUÇÃO DE MOVIMENTO
+========================================================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    .ensana-guide-mascot{
+
+        animation:none;
+
+    }
+
+    .ensana-guide-mascot img{
+
+        transition:none;
+
+    }
+
+}
+
+/* ==========================================================
+        TRANSIÇÃO DOS PERSONAGENS ENSANA
+========================================================== */
+
+.ensana-guide-mascot img{
+
+    opacity:1;
+
+    transform:
+        translateY(0)
+        scale(1)
+        rotate(0deg);
+
+    transition:
+        opacity .35s ease,
+        transform .35s cubic-bezier(.22,1,.36,1);
+
+}
+
+
+/* personagem saindo */
+
+.ensana-guide-mascot.changing img{
+
+    opacity:0;
+
+    transform:
+        translateY(10px)
+        scale(.85)
+        rotate(-4deg);
+
+}
+
+
+/* personagem entrando */
+
+.ensana-guide-mascot.entering img{
+
+    animation:
+        ensanaMascotEnter
+        .55s
+        cubic-bezier(.22,1,.36,1)
+        forwards;
+
+}
+
+
+@keyframes ensanaMascotEnter{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+            translateY(12px)
+            scale(.82)
+            rotate(-5deg);
+
+    }
+
+    60%{
+
+        opacity:1;
+
+        transform:
+            translateY(-4px)
+            scale(1.06)
+            rotate(2deg);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1)
+            rotate(0deg);
+
+    }
+
+}

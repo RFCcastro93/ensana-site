@@ -1,0 +1,716 @@
+/* =========================================================
+   ENSANA
+   PÁGINA EM CONSTRUÇÃO
+========================================================= */
+
+
+/* =========================================================
+   RESET LOCAL
+========================================================= */
+
+.construction-page,
+.construction-page * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PÁGINA
+========================================================= */
+
+.construction-page {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 60px 20px;
+
+    background:
+
+        radial-gradient(
+            circle at 90% 10%,
+            rgba(153, 204, 145, 0.28),
+            transparent 35%
+        ),
+
+        radial-gradient(
+            circle at 5% 85%,
+            rgba(255, 174, 139, 0.22),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #fcfdfc 55%,
+            #f8fcf8 100%
+        );
+
+}
+
+
+/* =========================================================
+   DECORAÇÕES
+========================================================= */
+
+.construction-decoration {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: 0;
+
+}
+
+
+.construction-green {
+
+    width: 260px;
+
+    height: 260px;
+
+    top: -100px;
+
+    right: -70px;
+
+    background: rgba(139, 195, 129, 0.18);
+
+    filter: blur(5px);
+
+}
+
+
+.construction-peach {
+
+    width: 220px;
+
+    height: 220px;
+
+    bottom: -80px;
+
+    left: -70px;
+
+    background: rgba(255, 172, 139, 0.17);
+
+    filter: blur(5px);
+
+}
+
+
+.construction-blue {
+
+    width: 80px;
+
+    height: 80px;
+
+    top: 35%;
+
+    left: 12%;
+
+    background: rgba(170, 215, 225, 0.18);
+
+}
+
+
+/* =========================================================
+   CONTEÚDO
+========================================================= */
+
+.construction-content {
+
+    width: 100%;
+
+    max-width: 760px;
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.construction-logo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.construction-logo img {
+
+    width: 145px;
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+/* =========================================================
+   MASCOTE
+========================================================= */
+
+.construction-mascot {
+
+    width: 190px;
+
+    height: 190px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+    margin-bottom: -8px;
+
+    position: relative;
+
+    z-index: 3;
+
+}
+
+
+.construction-mascot::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+
+    height: 55px;
+
+    bottom: 5px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background: rgba(52, 91, 70, 0.12);
+
+    filter: blur(14px);
+
+    z-index: -1;
+
+}
+
+
+.construction-mascot img {
+
+    width: 180px;
+
+    height: 180px;
+
+    object-fit: contain;
+
+    animation: mascotFloat 4s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   ANIMAÇÃO DO URSINHO
+========================================================= */
+
+@keyframes mascotFloat {
+
+    0%,
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+}
+
+
+/* =========================================================
+   ETIQUETA
+========================================================= */
+
+.construction-label {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    background: #edf8ed;
+
+    color: #5e9d61;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+
+    margin-bottom: 20px;
+
+}
+
+
+.construction-label i {
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   TÍTULO
+========================================================= */
+
+.construction-content h1 {
+
+    margin: 0;
+
+    max-width: 760px;
+
+    font-size: clamp(
+        42px,
+        6vw,
+        70px
+    );
+
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+
+    font-weight: 800;
+
+    color: #25343a;
+
+}
+
+
+#construction-page-name {
+
+    color: #25343a;
+
+}
+
+
+/* =========================================================
+   TEXTO
+========================================================= */
+
+.construction-text {
+
+    max-width: 610px;
+
+    margin: 28px auto 0;
+
+    font-size: 18px;
+
+    line-height: 1.75;
+
+    color: #65758b;
+
+}
+
+
+.construction-subtext {
+
+    margin: 8px 0 0;
+
+    font-size: 16px;
+
+    color: #6aa36e;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================================
+   PROGRESSO
+========================================================= */
+
+.construction-progress {
+
+    width: 100%;
+
+    max-width: 390px;
+
+    margin-top: 30px;
+
+}
+
+
+.construction-progress-bar {
+
+    width: 100%;
+
+    height: 8px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    background: #edf2ee;
+
+}
+
+
+.construction-progress-bar span {
+
+    display: block;
+
+    width: 70%;
+
+    height: 100%;
+
+    border-radius: inherit;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #78b878,
+            #9acb8e,
+            #f6a17d
+        );
+
+    animation: progressMove 3s ease-in-out infinite alternate;
+
+}
+
+
+@keyframes progressMove {
+
+    from {
+
+        width: 55%;
+
+    }
+
+    to {
+
+        width: 78%;
+
+    }
+
+}
+
+
+.construction-progress small {
+
+    display: block;
+
+    margin-top: 9px;
+
+    font-size: 12px;
+
+    color: #8a98a8;
+
+}
+
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+
+.construction-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 14px;
+
+    margin-top: 32px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.construction-btn {
+
+    min-height: 50px;
+
+    padding: 0 25px;
+
+    border-radius: 999px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+
+}
+
+
+.construction-btn:hover {
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =========================================================
+   BOTÃO PRINCIPAL
+========================================================= */
+
+.construction-btn-primary {
+
+    color: #ffffff;
+
+    background: #7db576;
+
+    box-shadow:
+        0 12px 28px rgba(91, 145, 92, 0.20);
+
+}
+
+
+.construction-btn-primary:hover {
+
+    background: #6ba669;
+
+    box-shadow:
+        0 16px 32px rgba(91, 145, 92, 0.26);
+
+}
+
+
+/* =========================================================
+   BOTÃO SECUNDÁRIO
+========================================================= */
+
+.construction-btn-secondary {
+
+    color: #6da46b;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    border: 1.5px solid #83b97c;
+
+}
+
+
+.construction-btn-secondary:hover {
+
+    background: #ffffff;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+
+    .construction-page {
+
+        padding: 45px 20px;
+
+    }
+
+
+    .construction-logo {
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .construction-logo img {
+
+        width: 120px;
+
+    }
+
+
+    .construction-mascot {
+
+        width: 150px;
+
+        height: 150px;
+
+    }
+
+
+    .construction-mascot img {
+
+        width: 145px;
+
+        height: 145px;
+
+    }
+
+
+    .construction-content h1 {
+
+        font-size: clamp(
+            38px,
+            11vw,
+            54px
+        );
+
+        line-height: 1.08;
+
+    }
+
+
+    .construction-text {
+
+        font-size: 16px;
+
+        line-height: 1.65;
+
+        margin-top: 22px;
+
+    }
+
+
+    .construction-subtext {
+
+        font-size: 14px;
+
+    }
+
+
+    .construction-actions {
+
+        width: 100%;
+
+        flex-direction: column;
+
+    }
+
+
+    .construction-btn {
+
+        width: 100%;
+
+        max-width: 300px;
+
+    }
+
+
+    .construction-blue {
+
+        left: -30px;
+
+        top: 35%;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE PEQUENO
+========================================================= */
+
+@media (max-width: 430px) {
+
+
+    .construction-page {
+
+        min-height: 100svh;
+
+        padding: 30px 18px;
+
+    }
+
+
+    .construction-mascot {
+
+        width: 125px;
+
+        height: 125px;
+
+    }
+
+
+    .construction-mascot img {
+
+        width: 120px;
+
+        height: 120px;
+
+    }
+
+
+    .construction-label {
+
+        font-size: 11px;
+
+        padding: 8px 14px;
+
+    }
+
+
+    .construction-progress {
+
+        max-width: 300px;
+
+    }
+
+}
